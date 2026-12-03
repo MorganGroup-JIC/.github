@@ -6,8 +6,8 @@
       <stop offset="1" stop-color="#101216"/>
     </linearGradient>
     <linearGradient id="ic" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#252b35"/>
-      <stop offset="1" stop-color="#101216"/>
+      <stop offset="0" stop-color="#0b4a8c"/>
+      <stop offset="1" stop-color="#002a5a"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
@@ -19,16 +19,16 @@
   <!-- Logo -->
   <g transform="translate(56 50) scale(0.3)">
     <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#ic)"/>
-    <rect x="9" y="9" width="238" height="238" rx="53" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="2"/>
-    <path d="M84 210 C60 150 196 106 172 46" fill="none" stroke="#5ec8a8" stroke-width="16" stroke-linecap="round"/>
-    <path d="M172 210 C196 150 60 106 84 46" fill="none" stroke="#e0609f" stroke-width="16" stroke-linecap="round"/>
+    <rect x="9" y="9" width="238" height="238" rx="53" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
+    <path d="M84 210 C60 150 196 106 172 46" fill="none" stroke="#b9c0d9" stroke-width="16" stroke-linecap="round"/>
+    <path d="M172 210 C196 150 60 106 84 46" fill="none" stroke="#6e80ad" stroke-width="16" stroke-linecap="round"/>
     <circle cx="128" cy="128" r="17" fill="#e8b04a"/>
   </g>
 
   <!-- JIC type: Merriweather Bold / Black Italic for the title, Lato Light / Regular for text (src/fonts) -->
-  <text x="150" y="104" font-family="Merriweather" font-size="46" font-weight="bold" fill="#e6e8ec">Morgan <tspan font-weight="900" font-style="italic" fill="#5ec8a8">Group</tspan></text>
+  <text x="150" y="104" font-family="Merriweather" font-size="46" font-weight="bold" fill="#e6e8ec">Morgan <tspan font-weight="900" font-style="italic" fill="#b9c0d9">Group</tspan></text>
   <text x="58" y="160" font-family="Lato" font-size="23" fill="#e6e8ec">John Innes Centre</text>
   <text x="58" y="190" font-family="Lato Light" font-size="21" fill="#a3abb7">How meiotic recombination is controlled in plants</text>
-  <rect x="58" y="214" width="520" height="52" rx="11" fill="#5ec8a8"/>
-  <text x="318" y="247" font-family="Lato" font-size="21.5" fill="#06231b" text-anchor="middle">Visit our website  →  morgangroup-jic.github.io</text>
+  <rect x="58" y="214" width="520" height="52" rx="11" fill="#b9c0d9"/>
+  <text x="318" y="247" font-family="Lato" font-size="21.5" fill="#003976" text-anchor="middle">Visit our website  →  morgangroup-jic.github.io</text>
 </svg>
