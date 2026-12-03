@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <!-- Static layer of profile/banner.webp; make_banner.sh puts the looping turntable video in the dark box on the right. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1f26"/>
+      <stop offset="1" stop-color="#101216"/>
+    </linearGradient>
+    <linearGradient id="ic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#252b35"/>
+      <stop offset="1" stop-color="#101216"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="23" fill="none" stroke="#2a2f38" stroke-width="2"/>
+
+  <!-- Video box: 540 x 230 at (630, 35) -->
+  <rect x="629" y="34" width="542" height="232" rx="13" fill="#000" stroke="#2a2f38" stroke-width="2"/>
+
+  <!-- Logo -->
+  <g transform="translate(56 50) scale(0.3)">
+    <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#ic)"/>
+    <rect x="9" y="9" width="238" height="238" rx="53" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="2"/>
+    <path d="M84 210 C60 150 196 106 172 46" fill="none" stroke="#5ec8a8" stroke-width="16" stroke-linecap="round"/>
+    <path d="M172 210 C196 150 60 106 84 46" fill="none" stroke="#e0609f" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="128" cy="128" r="17" fill="#e8b04a"/>
+  </g>
+
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="150" y="104" font-size="50" font-weight="bold" fill="#e6e8ec">Morgan <tspan fill="#5ec8a8">Group</tspan></text>
+    <text x="58" y="160" font-size="23" fill="#e6e8ec">John Innes Centre</text>
+    <text x="58" y="190" font-size="20" fill="#8d95a3">How meiotic recombination is controlled in plants</text>
+    <rect x="58" y="214" width="520" height="52" rx="11" fill="#5ec8a8"/>
+    <text x="318" y="248" font-size="22" font-weight="bold" fill="#06231b" text-anchor="middle">Visit our website  →  morgangroup-jic.github.io</text>
+  </g>
+</svg>
