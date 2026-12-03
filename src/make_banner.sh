@@ -14,6 +14,12 @@ bx=$(px 630); by=$(px 35); bw=$(px 540); bh=$(px 230); r=$(px 12)
 bw=$((bw / 2 * 2)); bh=$((bh / 2 * 2))
 tmp="$(mktemp -d)"; trap 'rm -rf "$tmp"' EXIT
 
+# Render with the fonts in src/fonts (fontconfig backend, so no fonts need installing)
+cat > "$tmp/fonts.conf" <<FCEOF
+<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd">
+<fontconfig><dir>$here/fonts</dir><include ignore_missing="yes">/opt/homebrew/etc/fonts/fonts.conf</include><cachedir>$tmp/fc-cache</cachedir></fontconfig>
+FCEOF
+export FONTCONFIG_FILE="$tmp/fonts.conf" PANGOCAIRO_BACKEND=fc
 rsvg-convert -w "$W" "$here/banner-base.svg" -o "$tmp/base.png"
 cat > "$tmp/mask.svg" <<EOF
 <svg xmlns="http://www.w3.org/2000/svg" width="$bw" height="$bh"><rect width="$bw" height="$bh" fill="#000"/><rect width="$bw" height="$bh" rx="$r" fill="#fff"/></svg>
