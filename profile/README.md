@@ -8,6 +8,6 @@ All of these run in your web browser. Nothing to install, and your images never 
 
 | | Tool | |
 |---|---|---|
-| <img src="https://morgangroup-jic.github.io/SynaptoSnap/icon.svg" width="40" alt=""> | **[SynaptoSnap](https://morgangroup-jic.github.io/SynaptoSnap/)**<br>View and annotate synaptonemal complexes in 3D-SIM `.czi` images. | [Source](https://github.com/MorganGroup-JIC/SynaptoSnap) |
-| <img src="https://morgangroup-jic.github.io/FociMapper/icon.svg" width="40" alt=""> | **[FociMapper](https://morgangroup-jic.github.io/FociMapper/)**<br>Measure HEI10 foci along SNT-traced chromosome axes. | [Source](https://github.com/MorganGroup-JIC/FociMapper) |
-| <img src="https://morgangroup-jic.github.io/HEI10/icon.svg" width="40" alt=""> | **[HEI10Sim](https://morgangroup-jic.github.io/HEI10/)**<br>Run the HEI10 coarsening model of crossover positioning. | [Source](https://github.com/MorganGroup-JIC/HEI10) |
+| <img src="https://morgangroup-jic.github.io/SynaptoSnap/icon.svg?v=abd6848f" width="40" alt=""> | **[SynaptoSnap](https://morgangroup-jic.github.io/SynaptoSnap/)**<br>View and annotate synaptonemal complexes in 3D-SIM `.czi` images. | [Source](https://github.com/MorganGroup-JIC/SynaptoSnap) |
+| <img src="https://morgangroup-jic.github.io/FociMapper/icon.svg?v=396e025e" width="40" alt=""> | **[FociMapper](https://morgangroup-jic.github.io/FociMapper/)**<br>Measure HEI10 foci along SNT-traced chromosome axes. | [Source](https://github.com/MorganGroup-JIC/FociMapper) |
+| <img src="https://morgangroup-jic.github.io/HEI10/icon.svg?v=08ad1841" width="40" alt=""> | **[HEI10Sim](https://morgangroup-jic.github.io/HEI10/)**<br>Run the HEI10 coarsening model of crossover positioning. | [Source](https://github.com/MorganGroup-JIC/HEI10) |
