@@ -1,4 +1,4 @@
-<a href="https://morgangroup-jic.github.io/"><img src="https://raw.githubusercontent.com/MorganGroup-JIC/.github/main/profile/banner.webp?v=e75cbbdb" alt="Morgan Group, John Innes Centre. Visit our website: morgangroup-jic.github.io" width="100%"></a>
+<a href="https://morgangroup-jic.github.io/"><img src="https://raw.githubusercontent.com/MorganGroup-JIC/.github/main/profile/banner.webp?v=6c3b92d9" alt="Morgan Group, John Innes Centre. Visit our website: morgangroup-jic.github.io" width="100%"></a>
 
 We study the molecular mechanisms of meiotic recombination, using *Arabidopsis* and wheat, at the [John Innes Centre](https://www.jic.ac.uk/). The group is led by [Dr Chris Morgan](https://www.jic.ac.uk/people/chris-morgan/).
 
